@@ -6,4 +6,5 @@ trase x5, \
 antmnt \
 kleme siroke, \
 vezice, \
-perfe od elektrona, 
+perfe od elektrona, \
+silikon, \
